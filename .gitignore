@@ -1,0 +1,16 @@
+build/
+Debug/
+Release/
+.metadata/
+.settings/language.settings.xml
+*.launch
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.hex
+*.bin
+*.map
+.DS_Store
+__pycache__/
